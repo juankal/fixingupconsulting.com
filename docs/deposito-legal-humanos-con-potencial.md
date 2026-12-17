@@ -11,7 +11,7 @@ Estado actualizado al 29 de octubre de 2026. La versión 3 del libro está publi
 ## Pendientes abiertos
 
 1. Revisar la casilla y el correo por la recepción, observaciones y certificado de la BNP, así como la respuesta a la consulta de autoría.
-2. Confirmar si corresponde tramitar ISBN; el PDF publicado no contiene uno.
+2. ISBN: el trámite se sigue en [isbn-humanos-con-potencial.md](isbn-humanos-con-potencial.md).
 3. Si la BNP observa el campo de folios, atender su indicación: el FUT generado mostró **1** para un ejemplar digital; el manual ejemplifica el conteo de ejemplares físicos, pero no se verificó una regla específica para archivos digitales.
 
 ## Historial
