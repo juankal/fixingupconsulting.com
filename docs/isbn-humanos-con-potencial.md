@@ -1,11 +1,12 @@
 # ISBN: Humanos con Potencial (2.ª edición digital)
 
-Estado al 17 de diciembre de 2026. La editorial está registrada en RISBN, pero la solicitud de ISBN no se puede enviar hasta que la BNP apruebe el registro de editor.
+Estado al 19 de diciembre de 2026. La editorial está registrada en RISBN, pero la solicitud de ISBN no se puede enviar hasta que la BNP apruebe el registro de editor.
 
 ## Estado actual
 
 - **Registro de editor:** FIXING UP CONSULTING E.I.R.L. (RUC 20606816881) se registró en [RISBN](https://isbn.bnp.gob.pe) el 17/12/2026 como persona jurídica, con el sello «Fondo Editorial Fixing Up». El usuario de acceso es el RUC; la contraseña la guardó Juan Carlos y no se registra aquí. La solicitud figura como radicado **E 369904**, «En proceso», sin fecha de gestión (revisado el 17/12).
 - **Solicitud de ISBN:** se llenó el 17/12 sin enviarla. Al pulsar ENVIAR, RISBN responde «Por favor seleccione: Sello editorial» y la lista de sellos está vacía. Lo más probable es que el sello se habilite al aprobarse E 369904; no se confirmó con la BNP.
+- **Revisión del 19/12:** E 369904 sigue «En proceso», sin fecha de gestión; es la única solicitud de la cuenta. El menú «Solicitudes» tiene además una opción **«Solicitud sello editorial»** (formulario aparte con nombre del sello y producción anual, que advierte que para hacer efectiva la solicitud de sello hay que registrar un título). No se usó, para no duplicar el sello ya indicado en el registro: se consulta primero a la Agencia en el borrador de abajo.
 - La primera edición (2021) tiene ISBN 978-612-48456-0-4 a nombre de Escuela de Posgrado Newman S.A.C.; esta segunda edición, editada por Fixing Up, necesita uno propio.
 
 ## Datos del registro de editor
@@ -60,6 +61,8 @@ Asunto: Solicitud de aprobación del registro de editor E 369904, FIXING UP CONS
 > Al intentar solicitar el ISBN de nuestro título *Humanos con potencial: mirada administrativa, organizacional y digital sobre su gestión* (2.ª edición, publicación electrónica), el sistema no nos permite enviar la solicitud: indica «Por favor seleccione: Sello editorial», pero la lista de sellos aparece vacía.
 >
 > Les solicitamos, por favor, aprobar el registro E 369904 y habilitar el sello «Fondo Editorial Fixing Up». Si falta algún documento o dato, les agradeceremos indicarnos qué debemos enviar.
+>
+> Asimismo, en el menú «Solicitudes» de RISBN aparece la opción «Solicitud sello editorial». Les agradeceremos confirmarnos si debemos presentar esa solicitud para el sello «Fondo Editorial Fixing Up» o si basta con la aprobación del registro E 369904, ya que el sello se indicó al registrar la editorial y no quisiéramos duplicar el trámite.
 >
 > Quedamos atentos a su respuesta.
 >
