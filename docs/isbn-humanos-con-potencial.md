@@ -40,7 +40,7 @@ La BNP tiene dos registros de Yábar Vega que solo difieren en tildes; Juan Carl
 
 ## Pendientes
 
-1. Revisar E 369904 en [Consulta de solicitudes](https://isbn.bnp.gob.pe/user.php?mode=solicitudes&estado=en_proceso) y el correo `gerencia@`. Si el 18/12 sigue «En proceso», enviar a la Agencia ISBN el mensaje de abajo (falta verificar el correo de la Agencia).
+1. Revisar E 369904 en [Consulta de solicitudes](https://isbn.bnp.gob.pe/user.php?mode=solicitudes&estado=en_proceso) y el correo `gerencia@`. Si el 18/12 sigue «En proceso», enviar a la Agencia ISBN el mensaje de abajo a **isbn.bnp@bnp.gob.pe** (verificado el 19/12/2026 en la [ficha oficial del servicio en gob.pe](https://www.gob.pe/23748-solicitar-asignacion-del-codigo-isbn-y-codigo-de-barras-a-una-publicacion), canal de consultas; también teléfono (01) 513-6900, anexos 7136 y 7137). Las páginas antiguas de `bnp.gob.pe/servicios/isbn/` ahora redirigen a `gob.pe/bnp`.
 2. Cuando aparezca el sello, volver a llenar la solicitud con la tabla anterior y enviarla.
 3. Remitir cubierta, portada y hoja de créditos, y pagar S/ 37.00 en https://pagosenlinea.bnp.gob.pe (lo hace Juan Carlos o Jehovanni).
 4. Con el ISBN asignado, agregarlo a la hoja de créditos y publicar una nueva versión del PDF en OMP.
