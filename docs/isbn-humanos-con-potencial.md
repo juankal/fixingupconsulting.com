@@ -1,12 +1,13 @@
 # ISBN: Humanos con Potencial (2.ª edición digital)
 
-Estado al 19 de diciembre de 2026. La editorial está registrada en RISBN, pero la solicitud de ISBN no se puede enviar hasta que la BNP apruebe el registro de editor.
+Estado al 21 de diciembre de 2026. La editorial está registrada en RISBN, pero la solicitud de ISBN no se puede enviar hasta que la BNP apruebe el registro de editor.
 
 ## Estado actual
 
 - **Registro de editor:** FIXING UP CONSULTING E.I.R.L. (RUC 20606816881) se registró en [RISBN](https://isbn.bnp.gob.pe) el 17/12/2026 como persona jurídica, con el sello «Fondo Editorial Fixing Up». El usuario de acceso es el RUC; la contraseña la guardó Juan Carlos y no se registra aquí. La solicitud figura como radicado **E 369904**, «En proceso», sin fecha de gestión (revisado el 17/12).
 - **Solicitud de ISBN:** se llenó el 17/12 sin enviarla. Al pulsar ENVIAR, RISBN responde «Por favor seleccione: Sello editorial» y la lista de sellos está vacía. Lo más probable es que el sello se habilite al aprobarse E 369904; no se confirmó con la BNP.
 - **Revisión del 19/12:** E 369904 sigue «En proceso», sin fecha de gestión; es la única solicitud de la cuenta. El menú «Solicitudes» tiene además una opción **«Solicitud sello editorial»** (formulario aparte con nombre del sello y producción anual, que advierte que para hacer efectiva la solicitud de sello hay que registrar un título). No se usó, para no duplicar el sello ya indicado en el registro: se consulta primero a la Agencia en el borrador de abajo.
+- **Revisión del 21/12:** E 369904 sigue «En proceso», sin fecha de gestión; el detalle no muestra observaciones ni pide documentos, y es la única solicitud de la cuenta. La lista «Sello editorial» del formulario de ISBN sigue vacía. No se llenó ni envió nada. El mensaje a la Agencia aún no se ha enviado, según Juan Carlos.
 - La primera edición (2021) tiene ISBN 978-612-48456-0-4 a nombre de Escuela de Posgrado Newman S.A.C.; esta segunda edición, editada por Fixing Up, necesita uno propio.
 
 ## Datos del registro de editor
@@ -41,7 +42,7 @@ La BNP tiene dos registros de Yábar Vega que solo difieren en tildes; Juan Carl
 
 ## Pendientes
 
-1. Revisar E 369904 en [Consulta de solicitudes](https://isbn.bnp.gob.pe/user.php?mode=solicitudes&estado=en_proceso) y el correo `gerencia@`. Si el 18/12 sigue «En proceso», enviar a la Agencia ISBN el mensaje de abajo a **isbn.bnp@bnp.gob.pe** (verificado el 19/12/2026 en la [ficha oficial del servicio en gob.pe](https://www.gob.pe/23748-solicitar-asignacion-del-codigo-isbn-y-codigo-de-barras-a-una-publicacion), canal de consultas; también teléfono (01) 513-6900, anexos 7136 y 7137). Las páginas antiguas de `bnp.gob.pe/servicios/isbn/` ahora redirigen a `gob.pe/bnp`.
+1. Revisar E 369904 en [Consulta de solicitudes](https://isbn.bnp.gob.pe/user.php?mode=solicitudes&estado=en_proceso) y el correo `gerencia@`. Como el 21/12 seguía «En proceso», Jehovanni debe enviar desde `gerencia@` a la Agencia ISBN el mensaje de abajo, a **isbn.bnp@bnp.gob.pe** (verificado el 19/12/2026 en la [ficha oficial del servicio en gob.pe](https://www.gob.pe/23748-solicitar-asignacion-del-codigo-isbn-y-codigo-de-barras-a-una-publicacion), canal de consultas; también teléfono (01) 513-6900, anexos 7136 y 7137). Las páginas antiguas de `bnp.gob.pe/servicios/isbn/` ahora redirigen a `gob.pe/bnp`.
 2. Cuando aparezca el sello, volver a llenar la solicitud con la tabla anterior y enviarla.
 3. Remitir cubierta, portada y hoja de créditos, y pagar S/ 37.00 en https://pagosenlinea.bnp.gob.pe (lo hace Juan Carlos o Jehovanni).
 4. Con el ISBN asignado, agregarlo a la hoja de créditos y publicar una nueva versión del PDF en OMP.
